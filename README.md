@@ -13,13 +13,15 @@
 
 ## About me
 
+<img align="right" width="400" src="assets/desk.svg" alt="Pixel art of a developer typing code at a desk at night, with rain on the window">
+
 I'm a software engineer and a Computer Science & Engineering student at American International University-Bangladesh (AIUB), majoring in Software Engineering.
 
-I build web products from end to end: the database, the API and the screens people use. Most of my work is in TypeScript, and I also write C#, PHP and Java.
-
-Outside the web, I work with IoT and embedded systems. For my thesis, my group is testing how well machine learning can forecast rainfall in Bangladesh.
+I build web products from end to end: the database, the API and the screens people use. Most of my work is in TypeScript, and I also write C#, PHP and Java. Outside the web, I work with IoT and embedded systems.
 
 I'm open to internships and junior software engineering roles. The best way to reach me is [email](mailto:raunakbiswas302@gmail.com).
+
+<br clear="right">
 
 ## Featured projects
 
@@ -69,28 +71,15 @@ I'm open to internships and junior software engineering roles. The best way to r
 
 ## Tech stack
 
-<table>
-<tr>
-<td><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=ts,js,cs,php,java,cpp,py" height="40" alt="TypeScript, JavaScript, C#, PHP, Java, C++, Python"></td>
-</tr>
-<tr>
-<td><b>Frontend</b></td>
-<td><img src="https://skillicons.dev/icons?i=react,next,tailwind,html,css" height="40" alt="React, Next.js, Tailwind CSS, HTML, CSS"></td>
-</tr>
-<tr>
-<td><b>Backend</b></td>
-<td><img src="https://skillicons.dev/icons?i=nodejs,express,dotnet" height="40" alt="Node.js, Express, .NET"></td>
-</tr>
-<tr>
-<td><b>Databases</b></td>
-<td><img src="https://skillicons.dev/icons?i=mongodb,mysql" height="40" alt="MongoDB, MySQL"><br>SQL Server, Oracle</td>
-</tr>
-<tr>
-<td><b>Tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel" height="40" alt="Git, GitHub, VS Code, Postman, Figma, Vercel"></td>
-</tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="Scrolling list of the languages, frameworks, databases and tools listed below">
+</picture>
+
+- **Languages:** TypeScript, JavaScript, C#, PHP, Java, C++, Python
+- **Web:** React, Next.js, Tailwind CSS, Node.js, Express, ASP.NET Core
+- **Databases:** MongoDB, SQL Server, MySQL, Oracle
+- **Tools:** Git, GitHub, VS Code, Postman, Figma, Vercel
 
 ## Streak stats
 
