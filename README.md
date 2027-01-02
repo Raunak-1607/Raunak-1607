@@ -1,87 +1,111 @@
 <div align="center">
-  <h1 align="center">Hi 👋, I'm Raunak</h1>
-  
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2B90FF&center=true&vCenter=true&width=500&lines=Passionate+Full+Stack+Web+Developer;React+%26+Next.js+Enthusiast;Java+%26+C%2B%2B+Programmer;Always+Learning+%26+Building" alt="Typing SVG" />
-  </a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Raunak Biswas, Software Engineer">
+</picture>
+
+**[Portfolio](https://my-portfolio-eta-vert-89.vercel.app/)** &nbsp;·&nbsp;
+**[LinkedIn](https://www.linkedin.com/in/raunak-biswas-622817420/)** &nbsp;·&nbsp;
+**[raunakbiswas302@gmail.com](mailto:raunakbiswas302@gmail.com)**
+
 </div>
 
-<br/>
+## About me
 
-## 👨‍💻 About Me
+I'm a software engineer and a Computer Science & Engineering student at American International University-Bangladesh (AIUB), majoring in Software Engineering.
 
-* 🔭 I’m currently working on **building awesome web applications**.
-* 🌱 I’m currently learning **Advanced Web Technologies & System Design**.
-* 👯 I’m looking to collaborate on **Open Source Projects**.
-* 💬 Ask me about **Frontend Development, React, Java, C++**.
-* 📫 How to reach me: [raunakbiswas302@gmail.com](mailto:raunakbiswas302@gmail.com)
+I build web products from end to end: the database, the API and the screens people use. Most of my work is in TypeScript, and I also write C#, PHP and Java.
 
-<br/>
+Outside the web, I work with IoT and embedded systems. For my thesis, my group is testing how well machine learning can forecast rainfall in Bangladesh.
 
-## 🔗 Connect With Me
+I'm open to internships and junior software engineering roles. The best way to reach me is [email](mailto:raunakbiswas302@gmail.com).
 
-<p align="left">
-  <a href="mailto:raunakbiswas302@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/raunak-biswas-622817420/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://discordapp.com/users/raunakbiswas">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  </a>
-</p>
+## Featured projects
 
-<br/>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://beche-dew.vercel.app"><img src="assets/projects/bechedaw.jpg" alt="Bechedaw listings page with filters for category, price and condition"></a>
+<h3>Bechedaw</h3>
+<p>A marketplace for used goods. Admins approve sellers and listings, buyers pay through Stripe, and a Gemini assistant suggests items that are really for sale.</p>
+<p><sub>Next.js · TypeScript · Express · MongoDB · Stripe</sub></p>
+<p><a href="https://beche-dew.vercel.app"><b>Live site</b></a> · <a href="https://github.com/Raunak-1607/BecheDew">Client</a> · <a href="https://github.com/Raunak-1607/BecheDew_API">API</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Raunak-1607/Mobix"><img src="assets/projects/mobix.jpg" alt="Mobix product list with brand, price and stock filters"></a>
+<h3>Mobix</h3>
+<p>A phone shop with several branches. Customers order from a branch that has the phone, and each branch manages its own orders, payments and stock.</p>
+<p><sub>ASP.NET Core MVC · EF Core · SQL Server · 3-tier</sub></p>
+<p><a href="https://github.com/Raunak-1607/Mobix"><b>Code and demo</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://mentor-lagbe-client-phi.vercel.app/"><img src="assets/projects/mentorlagbe.jpg" alt="MentorLagbe home page with a tutor search box"></a>
+<h3>MentorLagbe</h3>
+<p>A tuition platform for Bangladesh. Tutors post classes, admins review them and students apply. Pro plans are paid through Stripe.</p>
+<p><sub>Next.js · TypeScript · Express · MongoDB · Stripe</sub></p>
+<p><a href="https://mentor-lagbe-client-phi.vercel.app/"><b>Live site</b></a> · <a href="https://github.com/Raunak-1607/MentorLagbe_Client">Client</a> · <a href="https://github.com/Raunak-1607/MentorLagbe_Server">API</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://book-nook-green-three.vercel.app/"><img src="assets/projects/booknook.jpg" alt="BookNook home page with recently added books"></a>
+<h3>BookNook</h3>
+<p>A small online library. Members add books, borrow them and return them, and the number of available copies updates each time.</p>
+<p><sub>Next.js · TypeScript · Express · MongoDB · Better Auth</sub></p>
+<p><a href="https://book-nook-green-three.vercel.app/"><b>Live site</b></a> · <a href="https://github.com/Raunak-1607/BookNook">Client</a> · <a href="https://github.com/Raunak-1607/BookNook_Server">API</a></p>
+</td>
+</tr>
+</table>
 
-## 🛠️ My Tech Stack
+### More projects
 
-### 🌐 Languages
-[![Languages](https://skillicons.dev/icons?i=html,css,js,ts,java,cpp,py)](https://github.com/Raunak-1607)
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| **[BazarDor](https://github.com/Raunak-1607/Bazar-Dor)** ([live](https://bazar-dor-alpha.vercel.app/)) | Estimated grocery prices in Bangla, by category, with price changes | Next.js, TypeScript, MongoDB |
+| **[DriveHub](https://github.com/Raunak-1607/Drive_Hub-Car-Showroom-Management-System)** | Car showroom system for admins, staff and customers. Group project, MVC without a framework | PHP, MySQL, JavaScript |
+| **[Bangla News 24](https://github.com/Raunak-1607/Bangla-News-24)** | Bangla news site with categories and a most-read list | Next.js, TypeScript, MongoDB |
+| **[Fit Log](https://github.com/Raunak-1607/Fit-Log)** | Workout planner that saves your plan in the browser | Next.js, TypeScript |
 
-### 💻 Frameworks & Libraries
-[![Frameworks & Libraries](https://skillicons.dev/icons?i=react,next,tailwind)](https://github.com/Raunak-1607)
+## Tech stack
 
-### 🗄️ Database & Deployment
-[![Database & Deployment](https://skillicons.dev/icons?i=mysql,vercel,netlify)](https://github.com/Raunak-1607)
-*Also experienced with **Oracle** databases!*
+<table>
+<tr>
+<td><b>Languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=ts,js,cs,php,java,cpp,py" height="40" alt="TypeScript, JavaScript, C#, PHP, Java, C++, Python"></td>
+</tr>
+<tr>
+<td><b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=react,next,tailwind,html,css" height="40" alt="React, Next.js, Tailwind CSS, HTML, CSS"></td>
+</tr>
+<tr>
+<td><b>Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=nodejs,express,dotnet" height="40" alt="Node.js, Express, .NET"></td>
+</tr>
+<tr>
+<td><b>Databases</b></td>
+<td><img src="https://skillicons.dev/icons?i=mongodb,mysql" height="40" alt="MongoDB, MySQL"><br>SQL Server, Oracle</td>
+</tr>
+<tr>
+<td><b>Tools</b></td>
+<td><img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel" height="40" alt="Git, GitHub, VS Code, Postman, Figma, Vercel"></td>
+</tr>
+</table>
 
-### 🎨 Tools & Design
-[![Tools & Design](https://skillicons.dev/icons?i=vscode,git,github,notion,figma)](https://github.com/Raunak-1607)
-
-<br/>
-
-## 📈 GitHub Statistics
+## Streak stats
 
 <div align="center">
-  <a href="https://github.com/Raunak-1607">
-    <img src="https://github-readme-stats.vercel.app/api?username=Raunak-1607&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  </a>
-  <a href="https://github.com/Raunak-1607">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raunak-1607&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-  </a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Raunak-1607&amp;border_radius=14&amp;background=050505&amp;border=30363D&amp;stroke=30363D&amp;ring=3FB950&amp;fire=3FB950&amp;currStreakNum=F5F5F5&amp;currStreakLabel=3FB950&amp;sideNums=F5F5F5&amp;sideLabels=F5F5F5&amp;dates=A9ADB3">
+  <img src="https://streak-stats.demolab.com/?user=Raunak-1607&amp;border_radius=14&amp;background=F7F7F5&amp;border=D1D9E0&amp;stroke=D1D9E0&amp;ring=1A7F37&amp;fire=1A7F37&amp;currStreakNum=0C0C0C&amp;currStreakLabel=1A7F37&amp;sideNums=0C0C0C&amp;sideLabels=0C0C0C&amp;dates=55595F" alt="GitHub streak: total contributions, current streak and longest streak">
+</picture>
 </div>
 
-### 🔥 Streak Stats
+## Contributions
+
 <div align="center">
-  <a href="https://github.com/Raunak-1607">
-    <img src="https://streak-stats.demolab.com/?user=Raunak-1607&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  </a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Raunak-1607/Raunak-1607/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Raunak-1607/Raunak-1607/output/github-contribution-grid-snake.svg" width="100%" alt="Animation of a snake eating the squares of my GitHub contribution graph">
+</picture>
 </div>
-
-### 🐍 GitHub Contributions Snake
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Raunak-1607/Raunak-1607/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Raunak-1607/Raunak-1607/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Raunak-1607/Raunak-1607/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
-
-<br/>
-
----
-
-<p align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=Raunak-1607&label=Profile%20views&color=blue&style=flat" alt="Profile Views" /> 
-</p>
